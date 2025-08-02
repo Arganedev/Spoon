@@ -1,0 +1,315 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.section1 {
+    width: 520px;
+    height: 144px;
+    margin-left: 135px;
+    margin-top: 120px;
+}
+
+.secion1 h1 {
+    font-style: bold;
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+}
+
+.section1 span {
+    font-style: thin;
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 36px;
+    color: #CCCCCC;
+}
+
+.section2 {
+    width: 1190;
+    height: 330px;
+    margin-left: 100    px;
+    margin-top: 90px;
+}
+
+.section2 ul {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 135px;
+}
+
+.section2 ul li {
+    width: 377px;
+    height: 330px;
+    margin-left: 10px;
+}
+
+.section2 ul li img {
+    width: 60px;
+    height: 60px;
+    margin-top: 51px;
+    margin-left: 41px;
+}
+
+.section2 ul li h3 {
+    margin-top: 25px;
+    margin-left: 41px;
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+;
+}
+
+.section2 ul li p {
+    margin-top: 13px;
+    margin-left: 41px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 13px;
+    line-height: 24px;
+    color: #999999;
+}
+
+img {
+    width: 1380px;
+    height: 720px;
+    margin-top: 120px;
+    margin-left: 30px;
+}
+
+.section3 {
+    width: 685px;
+    height: 144px;
+    margin-top: 115px;
+    margin-left: 357px;
+    
+}
+
+.section3 h1 {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+    text-align: center;
+}
+
+.section3 h1 span {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 100;
+    font-style: thin;
+    font-size: 24px;
+    line-height: 36px;
+    color: #999999;
+}
+
+.section3 a {
+    margin-top: 6px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-size: 11px;
+    line-height: 18px;
+    color: #5AB963;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.section4 {
+    width: 1170px;
+    height: 330px;
+}
+
+.section4 ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section4 ul li img {
+    width: 470px;
+    height: 330px;
+    margin-left: 135px;
+    margin-top: 240px;
+}
+
+.section4 ul li:last-child {
+    width: 370px;
+    height: 330px;
+    margin-left: 100px;
+    margin-top: 240px;
+}
+
+.section4 ul li h3 {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+}
+
+.section4 ul li h3 span {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 24px;
+    line-height: 36px;
+    color: #999999;
+}
+
+.section4 ul li p {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 13px;
+    line-height: 24px;
+    color: #999999;
+    margin-top: 25px;
+}
+
+.section5 {
+    width: 1170px;
+    height: 330px;
+    margin-left: 135px;
+    margin-top: 90px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.xato {
+    width: 370px;
+    height: 330px;
+    position: relative;
+    left: 230px;
+    top: 300px;
+}
+
+.section5 ul li img {
+    width: 470px;
+    height: 330px;
+    margin-left: 100px;
+    position: relative;
+    bottom: 200px;
+    left: 635px;
+}
+
+.section5 ul li h3 {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 24px;
+    line-height: 36px;
+    color: #000000;
+}
+
+.section5 ul li h3 span {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 24px;
+    line-height: 36px;
+    color: #999999;
+}
+
+.section5 ul li p {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 13px;
+    line-height: 24px;
+    color: #999999;
+    margin-top: 25px;
+}
+
+.section6 {
+    width: 1170px;
+    height: 54px;
+    margin-left: 135px;
+    position: relative;
+    top: 400px;
+    text-align: center;
+}
+
+.section6 h1 {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.section6 a {
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 11px;
+    line-height: 18px;
+    color: #5AB963;
+    text-decoration: none;
+}
+
+.section7 {
+    width: 1170px;
+    height: 111px;
+    margin-left: 135px;
+    position: relative;
+    top: 725px;
+}
+
+.section7 ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section7 ul li a {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 16px;
+    line-height: 24px;
+    color:#5AB963;
+    text-decoration: none;
+}
+
+.section7 ul li h3 {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 400;
+    font-style: regular;
+    font-size: 24px;
+    line-height: 36px;
+    color:#000000;
+}
+
+.section7 ul li h3 span {
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 100;
+    font-style: thin;
+    font-size: 24px;
+    line-height: 36px;
+    color: #999999;
+}
+    
+.section7 ul li button {
+    width: 160px;
+    height: 60px;
+    background-color: #5AB963;
+    border: none;
+    font-family: "Libre Franklin", sans-serif;
+    font-weight: 400px;
+    font-size: 16px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+    border-radius: 8px;
+    cursor: pointer;
+}
